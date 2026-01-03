@@ -3,7 +3,7 @@ let tree = document.querySelector('.tree');
 let found = document.querySelector('.found');
 let find = document.querySelector('#find');
 let christmas = document.querySelector('#christmas');
-let open = document.querySelector('#open')
+let open = document.querySelector('#open');
 let check = false;
 find.addEventListener('click', ()=>{
     if(check == false) {
